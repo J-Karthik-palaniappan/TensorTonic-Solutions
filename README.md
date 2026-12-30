@@ -28,6 +28,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Sum of Array](https://www.tensortonic.com/problems/sum-of-array?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a multi-block CUDA sum reduction that combines partial block sums into one scalar output. |
 | [Vector Addition](https://www.tensortonic.com/problems/vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. |
 | [Merge the Most Frequent Pair](https://www.tensortonic.com/projects/tiny-gpt/gpt-bpe-merge-step?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Next-Token Cross-Entropy over a Batch](https://www.tensortonic.com/projects/tiny-gpt/gpt-next-token-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/karthikpalaniappan2003?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
